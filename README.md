@@ -1,6 +1,6 @@
 # Faithism
 
-Website for **The Faithist Manifesto**, first published September 28, 2013 by FreonBale.
+Website for **The Faithist Manifesto**, first published September 28, 2013 by Freon Bale.
 
 A plain static site (HTML + CSS, no build step), ready for GitHub Pages.
 
