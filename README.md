@@ -8,10 +8,12 @@ A plain static site (HTML + CSS, no build step), ready for GitHub Pages.
 - `manifesto.html`: the full manifesto
 - `style.css`: shared styles
 
-## Publish on GitHub Pages
+## Hosting on Cloudflare
 
-1. Push these files to the `main` branch.
-2. In the repo, open **Settings → Pages**, set **Source** to *Deploy from a branch*, and pick `main` / `(root)`.
-3. The site goes live at `https://<username>.github.io/<repo>/` within a minute or two.
+The site is served by Cloudflare Workers (static assets), configured in `wrangler.jsonc`.
+Files listed in `.assetsignore` are not published.
 
-To use your own domain, add it under **Settings → Pages → Custom domain** and point your DNS at GitHub Pages.
+One-time setup: in the Cloudflare dashboard, go to **Workers & Pages → Create → Import a repository**,
+pick `Subspacing/faithism`, leave the build command empty, and deploy. After that, every push to `main` redeploys.
+
+To use your own domain, open the Worker's **Settings → Domains & Routes → Add → Custom domain**.
